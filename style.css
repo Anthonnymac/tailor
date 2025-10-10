@@ -473,7 +473,7 @@ button:hover{
 }
 /* FOOTER PART */
 .footer {
-  background-image: url(./images/footer-bg.png);
+  background-image: url(foot.jpg);
   height: fit-content;
   background-position: center;
   background-repeat: no-repeat;
