@@ -1,0 +1,309 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.body {
+  width: 100%;
+}
+
+header {
+  width: 100%;
+  height: 15vh;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  background-color: white;
+}
+.header-content {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  width: fit-content;
+  font-size: 40px;
+  color: goldenrod;
+  font-weight: bold;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.navigations {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.nav1 {
+  display: flex;
+  gap: 40px;
+}
+.nav1 a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+}
+.nav1 a:hover {
+  color: goldenrod;
+}
+.navigations .visit-btn {
+  height: 100%;
+  background-color: goldenrod;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 60px;
+  font-size: 20px;
+}
+.navigations .menu {
+  font-size: 30px;
+}
+.menu {
+  display: none;
+}
+.menu-tray {
+  width: 100%;
+  height: fit-content;
+  /* background-color: red; */
+  display: none;
+  justify-content: center;
+}
+.menu-tray-content {
+  width: 75%;
+  /* border: 2px solid red; */
+  background-color: navy;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nav2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.nav2 a,
+.menu-tray-content .visit-btn {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  padding: 10px 30px;
+}
+
+.nav2 a:hover,
+.menu-tray-content .visit-btn:hover {
+  background-color: white;
+  color: black;
+}
+.cancel-btn {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  color: white;
+  font-size: 30px;
+}
+.cancel-btn i {
+  cursor: pointer;
+}
+
+main {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 128, 0.532),
+      rgba(0, 0, 0, 0.902)
+    ),
+    url("images/tailor01.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+.main-content {
+  width: 90%;
+  height: 90%;
+  display: flex;
+}
+
+.intro-text {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  gap: 20px;
+}
+
+.intro-text img {
+  animation-name: mac;
+  animation-duration: 30s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes mac {
+  from {
+    rotate: 0deg;
+  }
+  to {
+    rotate: 360deg;
+  }
+}
+.intro-text h1 {
+  font-size: 60px;
+}
+.intro-text p {
+  font-size: 22px;
+  width: 90%;
+}
+.intro-text .services-btn {
+  text-decoration: none;
+  font-size: 20px;
+  background-color: goldenrod;
+  width: fit-content;
+  padding: 20px 40px;
+  color: white;
+}
+.intro-img {
+  width: 50%;
+  height: 100%;
+  background-image: url(images/tailor01.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.icons {
+  background-color: goldenrod;
+  border: 1px solid goldenrod;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.imageone {
+  width: 100%;
+  height: 100%;
+}
+
+.grid-div {
+  margin-top: 120px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  width: 90%;
+  margin-left: 10%;
+}
+
+.grid-box {
+  /* width: 33%; */
+}
+
+.upper {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.icon-div {
+  width: 15%;
+  /* padding-top: 250px; */
+}
+
+.right {
+  width: 80%;
+}
+
+.imagetwo {
+  width: 100%;
+  overflow: hidden;
+  height: 370px;
+  position: relative;
+  background-color: red;
+}
+
+.imagetwo img {
+  width: 100%;
+  object-position: center;
+  object-fit: cover;
+  /* height: 100%; */
+  transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out; /* Keep or adjust transition for smooth effect */
+}
+
+.lower {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.empty-div {
+  width: 15%;
+}
+
+.words {
+  width: 80%;
+}
+
+.grid-box:hover .imagetwo {
+  transform: scale(1.1); /* Use transform: scale() for scaling */
+  /* transition: 2500ms; Keep or adjust transition duration */
+  transition: 100ms;
+}
+
+.grid-box:hover .upper {
+  color: goldenrod;
+}
+
+.grid-box:hover .icons {
+  background-color: white;
+  color: goldenrod;
+}
+
+.post {
+  width: 100%;
+  position: relative;
+}
+
+/* Screen sizes less than 964px */
+@media screen and (max-width: 964px) {
+  .nav1 {
+    display: none;
+  }
+  .menu {
+    display: block;
+  }
+  .menu-tray {
+    display: flex;
+  }
+  .main-content .intro-img {
+    display: none;
+  }
+  .main-content .intro-text {
+    width: 100%;
+  }
+  main {
+    height: fit-content;
+    padding: 30px 0px;
+  }
+}
+@media screen and (max-width: 540px) {
+  .main-content .intro-text h1 {
+    font-size: 45px;
+  }
+}
